@@ -1,0 +1,33 @@
+CHURN SUMMARY - Turning Losses into Loyalty
+Dataset: 10,000 customers | Overall churn: 35.7% (3,570 churned, 6,430 active)
+
+KEY INSIGHTS
+1. Monthly plans are the least sticky. Monthly churn is 46.8%, Quarterly 30.7% and
+   Yearly only 15.8%. Monthly customers are about half of the base, so they drive
+   most of the losses (2,314 of the 3,570 churned customers).
+
+2. Younger customers churn the most. Churn is 47.2% for ages 18-25, 35.6% for
+   26-35, 30.2% for 36-45, 20.7% for 46-55 and lower again for 56+.
+   Gender makes no real difference (about 35-36% for every group).
+
+3. Low session attendance is a strong churn predictor. Customers with fewer than 5
+   sessions churn at 58.7%, compared with only 19.6% for customers with 30+ sessions.
+
+4. Low feedback means high risk. Customers scoring below 5 churn at 51.9% versus
+   24.4% for scores of 8 and above. The 90 customers with BOTH <5 sessions and
+   <5 feedback churn at 75.6%.
+
+5. Inactivity is the earliest warning sign. 3,182 customers have not logged in for
+   60+ days and 98.9% of them are already churned. The 36 still marked active are
+   the "last chance" list for win-back offers.
+
+SUGGESTIONS
+- Offer discounts or a free month to move Monthly customers to Quarterly/Yearly plans.
+- Run an onboarding programme (free first sessions, buddy/trainer check-in) for the
+  18-25 age group and for anyone with fewer than 5 sessions in the first month.
+- Trigger an automatic re-engagement message after 14-30 days without login, well
+  before the 60-day mark.
+- Follow up personally on every feedback score below 5 within one week.
+
+NOTE: The dataset is synthetic (generated with a statistical model for this project),
+so the findings show the analysis method rather than real business results.
