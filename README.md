@@ -3,7 +3,8 @@
 A business case study on customer churn for a subscription-based fitness and wellness startup (yoga, gym, nutrition).
 The project uses **SQL** for analysis and **Excel** for an interactive dashboard, and ends with business recommendations.
 
-![Dashboard preview](dashboard/dashboard_preview.png)
+![Dashboard preview]<img width="1076" height="859" alt="dashboard_preview" src="https://github.com/user-attachments/assets/c8a88337-9327-4d47-ada7-1fc1cf342716" />
+
 
 ## Business Problem
 The management team of a fitness and wellness startup is worried about rising customer churn.
